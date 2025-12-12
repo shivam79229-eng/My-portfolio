@@ -1,0 +1,162 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            color: white;
+            background-image: url("image.png");
+            font-family: "Poppins", sans-serif;
+            font-weight: 400;
+            font-style: normal;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            height: 55px;
+            background-color: orange;
+            position:fixed;
+            top: 0;
+            width: 100%;
+        }
+
+        nav ul {
+            display: flex;
+            justify-content: center;
+        }
+
+        nav ul li {
+            list-style: none;
+            margin: 0 20px;
+        }
+
+        nav ul li a:hover {
+            color: coral;
+        }
+
+        nav ul li a {
+            color: white;
+        }
+
+        .firstsector {
+            display: flex;
+            justify-content: space-around;
+            margin: 110px 0;
+        }
+
+        .fert {
+            color: white;
+            font-size: 50px;
+            font-weight: 600;
+            margin-top: 60px;
+        }
+
+        .leftsector {
+            font-family: "Poppins", sans-serif;
+            font-weight: 400;
+            font-style: normal;
+            font-size: 40px;
+        }
+
+        .left {
+            font-size: 20px;
+            font-weight: 460;
+        }
+
+        .rtx {
+            color: gold;
+        }
+
+        .ramji {
+            color: darkorange;
+        }
+
+        .yui {
+            background: darkgreen;
+            font-size: 35px;
+            color: lightgreen;
+            margin: 18px 0;
+            border-radius: 40px;
+            border: 2px solid darkgreen;
+            padding: 5px;
+        }
+
+        .rui {
+            background: rgb(14, 154, 219);
+            font-size: 35px;
+            color: white;
+            margin: 18px ;
+            border-radius: 40px;
+            padding: 5px;
+        }
+
+        .sont {
+            font-family: 'Times New Roman', Times, serif;
+            padding: 23px;
+        }
+
+        .sontt {
+            font-family: 'Times New Roman', Times, serif;
+        }
+
+        .fext {
+            color: lightgreen;
+            text-decoration: none;
+        }
+
+        .rect {
+            color: white;
+            text-decoration: none;
+        }
+
+        #imgrt {
+            height: 380px;
+            width: 380px;
+            border-radius: 50%;
+            border: 10px solid yellow;
+        }
+
+        .remv {
+            text-decoration: none;
+        }
+
+        .rexti {
+            display: flex;
+            justify-content: flex-start;
+        }
+
+        .joki {
+            margin-left: 50px;
+        }
+
+        .denti {
+            margin-top: 32px;
+        }
+
+        .certy {
+            color: gold;
+        }
+
+        .brty {
+            margin: 20px;
+        }
+
+        .work {
+
+            text-align: center;
+            font-size: 35px;
+            font-weight: 600;
+        }
+
+        .wewant {
+            margin-top: 55px;
+            display: flex;
+            justify-content: space-around;
+        }
+        .ptier img{
+            height: 210px;
+        }

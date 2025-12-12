@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Form Validation</title>
+  <style>
+    .error { color: red; font-size: 14px; }
+    .kasuto{
+        text-align: center;
+        display: flex;
+        height: 600px;
+        justify-content:center;
+        align-items: center;
+    }
+    #myForm{
+        background-color: gold;
+        width: 400px;
+        border-radius: 8px;
+        border:2px solid burlywood;
+        /* box-shadow: inset; */        
+    }
+    
+  </style>
+</head>
+<body style="background-image: url('image.png');">
+  <div class="kasuto">
+  <form id="myForm">
+    <h1 style="color: deeppink;">Login Page</h1>
+    <label for="name">USERNAME:</label><br>
+    <input type="text" id="name" name="name">
+    <span id="nameError" class="error"></span><br><br>
+
+    <label for="password">Password:</label><br>
+    <input type="password" id="password" name="password">
+    <span id="passwordError" class="error"></span><br><br>
+
+    <button style="background-color: aquamarine; margin: 70px;" type="button" onclick="validateForm()">LOGIN</button>
+    <div class="main">
+      New User ?<a href="signup.html">Sign Up</a>
+    </div>
+  </form>
+  </div>
+
+  <script>
+    function validateForm() {
+      // Clear previous error messages
+      document.getElementById("nameError").textContent = "";
+      document.getElementById("passwordError").textContent = "";
+
+      let isValid = true;
+      // Name validation
+      const name = document.getElementById("name").value.trim();
+      if (name === "") {
+        document.getElementById("nameError").textContent = "Name is required.";
+        isValid = false;
+      }
+
+      // Password validation
+      const password = document.getElementById("password").value.trim();
+      if (password === "") {
+        document.getElementById("passwordError").textContent = "Password is required.";
+        isValid = false;
+      } else if (password.length < 6) {
+        document.getElementById("passwordError").textContent = "Password must be at least 6 characters long.";
+        isValid = false;
+      }
+
+      // If all validations pass
+      if (isValid) {
+       const storedName= localStorage.getItem("UserName");
+       const storedPassword= localStorage.getItem("Password");
+       if(name===storedName&&password===storedPassword){
+        alert("Form submitted successfully!");
+        window.location.href="index.html";
+              }else{
+                alert("Credentials are not correct");
+              }
+            }
+    }
+
+  </script>
+</body>
+</html>
+
+
+
